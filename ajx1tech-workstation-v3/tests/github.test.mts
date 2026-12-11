@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {extractLinks,safeUrl,matchesProject,type Repo} from '../lib/github.ts';
+test('only HTTPS links without credentials',()=>{assert.equal(safeUrl('javascript:alert(1)'),null);assert.equal(safeUrl('https://user:secret@example.org'),null);assert.equal(safeUrl('https://example.org'), 'https://example.org/')});
+test('labelled deployment and video extraction',()=>{const a=extractLinks('[Live demo](https://example.org/app)\n[Demo video](https://youtu.be/abc)\n[License](https://example.org/license)\nLive demo: https://example.org/app');assert.deepEqual(a.map(x=>[x.kind,x.url]),[['live','https://example.org/app'],['demo','https://youtu.be/abc']])});
+test('empty and unrelated README',()=>{assert.deepEqual(extractLinks(''),[]);assert.deepEqual(extractLinks('[Docs](https://example.org/docs)'),[])});
+test('strict name aliases',()=>{const r={name:'EquiDex_refined'} as Repo;assert.equal(matchesProject('equidex',r),true);assert.equal(matchesProject('councilai',r),false)});

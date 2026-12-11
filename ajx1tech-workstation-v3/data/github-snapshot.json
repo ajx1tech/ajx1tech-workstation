@@ -1,0 +1,407 @@
+{
+  "repos": [
+    {
+      "name": "airwise-ai",
+      "url": "https://github.com/ajx1tech/airwise-ai",
+      "description": "",
+      "language": "TypeScript",
+      "updated": "2026-11-29T17:38:42Z",
+      "homepage": "https://airwise-ai-beta.vercel.app/",
+      "fork": false
+    },
+    {
+      "name": "ajx1tech",
+      "url": "https://github.com/ajx1tech/ajx1tech",
+      "description": "",
+      "language": null,
+      "updated": "2026-06-03T11:30:41Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "ARBITR---AI-AGENT-ESCROW",
+      "url": "https://github.com/ajx1tech/ARBITR---AI-AGENT-ESCROW",
+      "description": "ARBITR is a decentralized escrow and dispute resolution platform on Weilchain using WUSD. It leverages the Icarus AI to analyze evidence and recommend resolutions. For security, AI decisions are cryptographically signed and executed via strict smart contracts and oracle bridges, ensuring a trustless, tamper-resistant arbitration layer.",
+      "language": "Rust",
+      "updated": "2026-03-15T05:30:51Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "ARBITR--AI-AGENT-W",
+      "url": "https://github.com/ajx1tech/ARBITR--AI-AGENT-W",
+      "description": "ARBITR — Trustless escrow meets AI arbitration on WeilChain. Lock funds in smart contracts, raise disputes, and let the Icarus AI agent analyze evidence & issue binding on-chain verdicts settled in WUSD. No middlemen. No bias. Just code.",
+      "language": null,
+      "updated": "2026-03-14T18:27:14Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "bharat-clock",
+      "url": "https://github.com/ajx1tech/bharat-clock",
+      "description": "",
+      "language": "HTML",
+      "updated": "2026-11-30T16:09:41Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "bypeel",
+      "url": "https://github.com/ajx1tech/bypeel",
+      "description": "AI-Powered Monitoring & Analysis of Bitcoin Transaction Traffic",
+      "language": "HTML",
+      "updated": "2026-10-13T16:25:49Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "campuspulse-aws",
+      "url": "https://github.com/ajx1tech/campuspulse-aws",
+      "description": "",
+      "language": "TypeScript",
+      "updated": "2026-11-27T09:11:04Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "certifications",
+      "url": "https://github.com/ajx1tech/certifications",
+      "description": "",
+      "language": null,
+      "updated": "2026-06-03T12:06:47Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "CivicCare",
+      "url": "https://github.com/ajx1tech/CivicCare",
+      "description": "",
+      "language": null,
+      "updated": "2026-07-05T19:00:49Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "CivicPulse",
+      "url": "https://github.com/ajx1tech/CivicPulse",
+      "description": "",
+      "language": "Dockerfile",
+      "updated": "2026-07-05T09:33:13Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "CivicPulse-overlay",
+      "url": "https://github.com/ajx1tech/CivicPulse-overlay",
+      "description": "",
+      "language": "TypeScript",
+      "updated": "2026-07-06T16:28:37Z",
+      "homepage": "https://civic-pulse-overlay.vercel.app/",
+      "fork": false
+    },
+    {
+      "name": "click-task-factory",
+      "url": "https://github.com/ajx1tech/click-task-factory",
+      "description": "",
+      "language": "Python",
+      "updated": "2026-12-06T18:15:02Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "codealpha_tasks",
+      "url": "https://github.com/ajx1tech/codealpha_tasks",
+      "description": "",
+      "language": "Solidity",
+      "updated": "2026-05-27T10:13:22Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "council-ai",
+      "url": "https://github.com/ajx1tech/council-ai",
+      "description": "",
+      "language": "TypeScript",
+      "updated": "2026-12-04T05:50:19Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "De-World",
+      "url": "https://github.com/ajx1tech/De-World",
+      "description": "A unified decentralized ecosystem combining De-Counter, De-Pay, De-Vote, and De-Vault.",
+      "language": "JavaScript",
+      "updated": "2026-05-18T16:55:18Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "ecosphere-ai",
+      "url": "https://github.com/ajx1tech/ecosphere-ai",
+      "description": "Carbon Footprint Awareness Platform ",
+      "language": "TypeScript",
+      "updated": "2026-06-21T08:38:31Z",
+      "homepage": "https://ecosphere-ai-tan.vercel.app/",
+      "fork": false
+    },
+    {
+      "name": "EquiDex_refined",
+      "url": "https://github.com/ajx1tech/EquiDex_refined",
+      "description": "EquiDex is an AI bias auditing platform that wraps any AI decision system as middleware, silently logs every decision, calculates discrimination statistics in real time, and generates compliance reports on demand.",
+      "language": "JavaScript",
+      "updated": "2026-04-28T08:57:22Z",
+      "homepage": null,
+      "fork": true
+    },
+    {
+      "name": "etherauthority-web3-internship",
+      "url": "https://github.com/ajx1tech/etherauthority-web3-internship",
+      "description": "",
+      "language": "Solidity",
+      "updated": "2026-10-31T11:00:40Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "festora-ai",
+      "url": "https://github.com/ajx1tech/festora-ai",
+      "description": "",
+      "language": "TypeScript",
+      "updated": "2026-11-01T18:59:07Z",
+      "homepage": "https://festora-ai-navy.vercel.app/",
+      "fork": false
+    },
+    {
+      "name": "finpilot-lite",
+      "url": "https://github.com/ajx1tech/finpilot-lite",
+      "description": "All-in-One Virtual Trading & Investment Sandbox",
+      "language": "HTML",
+      "updated": "2026-05-05T19:15:30Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "focusflow-ai",
+      "url": "https://github.com/ajx1tech/focusflow-ai",
+      "description": "",
+      "language": "TypeScript",
+      "updated": "2026-06-10T17:47:29Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "forge-agent",
+      "url": "https://github.com/ajx1tech/forge-agent",
+      "description": "",
+      "language": "TypeScript",
+      "updated": "2026-11-18T04:40:29Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "frontieratlas-ingestion-pipeline",
+      "url": "https://github.com/ajx1tech/frontieratlas-ingestion-pipeline",
+      "description": "",
+      "language": "Python",
+      "updated": "2026-11-23T17:11:07Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "Google-skills-lab-demo",
+      "url": "https://github.com/ajx1tech/Google-skills-lab-demo",
+      "description": "",
+      "language": null,
+      "updated": "2026-05-31T02:49:43Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "hackerrank-orchestrate-june26",
+      "url": "https://github.com/ajx1tech/hackerrank-orchestrate-june26",
+      "description": "",
+      "language": null,
+      "updated": "2026-06-27T12:11:23Z",
+      "homepage": null,
+      "fork": true
+    },
+    {
+      "name": "ksp-crime-chatbot",
+      "url": "https://github.com/ajx1tech/ksp-crime-chatbot",
+      "description": "",
+      "language": "JavaScript",
+      "updated": "2026-07-26T13:42:59Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "navismart",
+      "url": "https://github.com/ajx1tech/navismart",
+      "description": "",
+      "language": "TypeScript",
+      "updated": "2026-04-25T10:13:54Z",
+      "homepage": "https://navismart.vercel.app/",
+      "fork": false
+    },
+    {
+      "name": "seller-agent",
+      "url": "https://github.com/ajx1tech/seller-agent",
+      "description": "",
+      "language": "Python",
+      "updated": "2026-11-28T19:32:57Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "SimuTrader",
+      "url": "https://github.com/ajx1tech/SimuTrader",
+      "description": "",
+      "language": "JavaScript",
+      "updated": "2026-06-06T08:07:33Z",
+      "homepage": "https://simu-traderweb-git-main-ajx1techs-projects.vercel.app/",
+      "fork": false
+    },
+    {
+      "name": "skills-getting-started-with-github-copilot",
+      "url": "https://github.com/ajx1tech/skills-getting-started-with-github-copilot",
+      "description": "Exercise: Get started using GitHub Copilot",
+      "language": "JavaScript",
+      "updated": "2026-05-12T06:53:04Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "skills-introduction-to-github",
+      "url": "https://github.com/ajx1tech/skills-introduction-to-github",
+      "description": "Exercise: Introduction to GitHub",
+      "language": null,
+      "updated": "2026-05-11T12:59:46Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "stadiumpulse-ai",
+      "url": "https://github.com/ajx1tech/stadiumpulse-ai",
+      "description": "",
+      "language": "TypeScript",
+      "updated": "2026-07-19T05:13:13Z",
+      "homepage": "https://stadiumpulse-ai-eta.vercel.app/",
+      "fork": false
+    },
+    {
+      "name": "Submission-dystopia_qz",
+      "url": "https://github.com/ajx1tech/Submission-dystopia_qz",
+      "description": "ARBITR is a decentralized escrow and dispute resolution platform on Weilchain using WUSD. It leverages the Icarus AI to analyze evidence and recommend resolutions. For security, AI decisions are cryptographically signed and executed via strict smart contracts and oracle bridges, ensuring a trustless, tamper-resistant arbitration layer.",
+      "language": null,
+      "updated": "2026-03-14T12:38:59Z",
+      "homepage": "https://e01e723e-8aa0-4321-b02b-f11cfb0bf31c-00-2g5jgw3qb09yj.riker.replit.dev/",
+      "fork": false
+    },
+    {
+      "name": "The-Data-AI-Challenge-submission",
+      "url": "https://github.com/ajx1tech/The-Data-AI-Challenge-submission",
+      "description": "",
+      "language": "Python",
+      "updated": "2026-07-03T02:01:42Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "TrustIn",
+      "url": "https://github.com/ajx1tech/TrustIn",
+      "description": "TrustIn — Integrity-Gated Asset Passport ",
+      "language": "HTML",
+      "updated": "2026-09-27T18:12:17Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "unvibecode",
+      "url": "https://github.com/ajx1tech/unvibecode",
+      "description": "Complex code hides connections, workflows, and business risks.Unvibe complex code. Trace business workflows.",
+      "language": null,
+      "updated": "2026-11-15T03:36:20Z",
+      "homepage": "https://financeflash.github.io/unvibecode/",
+      "fork": true
+    },
+    {
+      "name": "votepath",
+      "url": "https://github.com/ajx1tech/votepath",
+      "description": "VotePath! a personalized AI-powered election guide that walks  you through every stage of the voting journey in plain language, your language.",
+      "language": "TypeScript",
+      "updated": "2026-05-03T03:24:35Z",
+      "homepage": null,
+      "fork": false
+    },
+    {
+      "name": "weil-hackathon",
+      "url": "https://github.com/ajx1tech/weil-hackathon",
+      "description": "This is to store artifacts for Xpecto 2026",
+      "language": "Rust",
+      "updated": "2026-09-05T07:31:31Z",
+      "homepage": null,
+      "fork": true
+    }
+  ],
+  "readmes": {
+    "airwise-ai": [],
+    "ajx1tech": [],
+    "ARBITR---AI-AGENT-ESCROW": [],
+    "ARBITR--AI-AGENT-W": [],
+    "bharat-clock": [],
+    "bypeel": [],
+    "campuspulse-aws": [],
+    "certifications": [],
+    "CivicCare": [],
+    "CivicPulse": [],
+    "CivicPulse-overlay": [],
+    "codealpha_tasks": [],
+    "council-ai": [],
+    "ecosphere-ai": [],
+    "etherauthority-web3-internship": [],
+    "focusflow-ai": [
+      {
+        "label": "![Live Demo",
+        "url": "https://img.shields.io/badge/Live--Demo-brightgreen.svg",
+        "kind": "live"
+      }
+    ],
+    "Google-skills-lab-demo": [],
+    "SimuTrader": [],
+    "skills-getting-started-with-github-copilot": [],
+    "skills-introduction-to-github": [],
+    "stadiumpulse-ai": [
+      {
+        "label": "**View Live Demo on Vercel**",
+        "url": "https://stadiumpulse-ai-support.vercel.app/",
+        "kind": "live"
+      }
+    ],
+    "Submission-dystopia_qz": [],
+    "The-Data-AI-Challenge-submission": [],
+    "unvibecode": [],
+    "votepath": [
+      {
+        "label": "Live",
+        "url": "https://votepath-744150666678.us-central1.run.app/",
+        "kind": "live"
+      }
+    ],
+    "weil-hackathon": []
+  },
+  "updated": "2026-12-11T18:27:52.299Z",
+  "warnings": [
+    "The operation was aborted due to timeout",
+    "fetch failed",
+    "The operation was aborted due to timeout",
+    "fetch failed",
+    "The operation was aborted due to timeout",
+    "fetch failed",
+    "fetch failed",
+    "The operation was aborted due to timeout",
+    "fetch failed",
+    "fetch failed",
+    "The operation was aborted due to timeout",
+    "The operation was aborted due to timeout"
+  ]
+}
